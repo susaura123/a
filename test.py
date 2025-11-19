@@ -7,7 +7,7 @@ from discord.ext import commands
 # ---------------- CONFIG ----------------
 API_KEY = "28a3793ee05048cb83069d15a0a7a648dc0e297651dfa3bca62d211fbb0b2215cde7754e4a9bdc75c1d80b687e457bd49697a2a28982f54e49ad546d767d1079"
 USER_ID = 5601063  # integer
-DISCORD_TOKEN = "MTQ0MDc0MDkyNjA1NzIyMjI3Ng.G3fgI6.ftMGviSGRHgO26gnle66pPYhNy3IFvzI9Cmh6w"
+DISCORD_TOKEN = os.getenv("DISCORD_TOKEN")
 
 RESULTS_PER_PAGE = 100  # more results fetched = more variety
 MEDIA_SAVE_FOLDER = "downloaded_media"
@@ -120,3 +120,4 @@ async def save(ctx, post_id: int, url: str):
 
 # ---------------- RUN BOT ----------------
 bot.run(DISCORD_TOKEN)
+
